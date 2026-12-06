@@ -33,15 +33,15 @@ Private bookmark index. Imports your Chrome bookmarks, sorts each link by what i
 
 <br clear="right" />
 
-<a href="https://appointments-app-pro.vercel.app/login"><img align="right" width="280" src="https://www.manueltorres.pro/shift.png" alt="Screenshot of Shift App" /></a>
+<a href="https://appointments-app-pro.vercel.app/"><img align="right" width="280" src="https://www.manueltorres.pro/shift.png" alt="Screenshot of Shift App" /></a>
 
-### [Shift App](https://appointments-app-pro.vercel.app/login)
+### [Shift App](https://appointments-app-pro.vercel.app/)
 
 Shift planner for teams: weekly grid, time off and vacation tracking, PDF export and an MCP server for AI assistants.
 
 <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
 
-<a href="https://appointments-app-pro.vercel.app/login"><b>Live demo</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/appointments-app-pro"><b>Repository</b></a>
+<a href="https://appointments-app-pro.vercel.app/"><b>Live demo</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/appointments-app-pro"><b>Repository</b></a>
 
 <br clear="right" />
 
