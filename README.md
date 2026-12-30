@@ -29,7 +29,7 @@ Private bookmark index. Imports your Chrome bookmarks, sorts each link by what i
 
 <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/Better%20Auth-18181B?style=flat-square&logo=betterauth&logoColor=FFFFFF" alt="Better Auth" /> <img src="https://img.shields.io/badge/Drizzle-18181B?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle" /> <img src="https://img.shields.io/badge/Neon-18181B?style=flat-square&logo=neon&logoColor=00E599" alt="Neon" />
 
-<a href="https://indice-phi.vercel.app"><b>Live demo</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/indice"><b>Repository</b></a>
+<a href="https://indice-phi.vercel.app"><b>App</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/indice"><b>Repository</b></a>
 
 <br clear="right" />
 
@@ -41,7 +41,7 @@ Shift planner for teams: weekly grid, time off and vacation tracking, PDF export
 
 <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
 
-<a href="https://appointments-app-pro.vercel.app/"><b>Live demo</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/appointments-app-pro"><b>Repository</b></a>
+<a href="https://appointments-app-pro.vercel.app/"><b>App</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/appointments-app-pro"><b>Repository</b></a>
 
 <br clear="right" />
 
@@ -53,7 +53,7 @@ My personal lab, a way to train creativity: written ideas, code and designs left
 
 <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" /> <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /> <img src="https://img.shields.io/badge/Tailwind-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind" /> <img src="https://img.shields.io/badge/Resend-18181B?style=flat-square&logo=resend&logoColor=FFFFFF" alt="Resend" />
 
-<a href="https://alwayscreating.es"><b>Live site</b></a>&nbsp;&nbsp;<a href="https://github.com/manuelt15/always_creating"><b>Repository</b></a>
+<a href="https://alwayscreating.es"><b>Website</b></a>
 
 <br clear="right" />
 
